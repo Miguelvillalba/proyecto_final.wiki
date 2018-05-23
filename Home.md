@@ -10,4 +10,4 @@ Welcome to the proyecto_final wiki!
 
 2.-Diseño
 
-    2.1.-Diseño
+    2.1.-Diseño de base de datos
