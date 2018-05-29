@@ -12,7 +12,7 @@ Introducción
 3 Propuesta de Solución
 
     3.1 Descripción
-    3.2 Difeenciador
+    3.2 Diferenciador
     3.3 Validación
     3.4 Objetivos
     3.5 Metas
