@@ -1,1 +1,1 @@
-*pendiente*
+Diseñar un dispositivo que sea capaz de interactuar con el vehiculo del usuario y su telefono movil, creando un enlace para asi lograr que el automovil se encienda solo con la autorizacion del mismo. 
