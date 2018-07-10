@@ -12,3 +12,9 @@ Mokups y diagramas
 ## Diagrama de selección de información (BD)
 
 ![mockup4](https://github.com/Miguelvillalba/proyecto_final/blob/master/docs/images/Diagrama.png)
+
+## Diagrama Registrar(1parte), Modulo Registro 
+![mockup4](https://github.com/Miguelvillalba/proyecto_final/blob/master/docs/images/1registrar.PNG)
+
+## Diagrama Registrar(2parte), Modulo Registro 
+![mockup4](https://github.com/Miguelvillalba/proyecto_final/blob/master/docs/images/2registrar.PNG)
