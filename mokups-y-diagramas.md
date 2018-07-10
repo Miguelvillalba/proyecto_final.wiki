@@ -18,3 +18,6 @@ Mokups y diagramas
 
 ## Diagrama Registrar(2parte), Modulo Registro 
 ![mockup4](https://github.com/Miguelvillalba/proyecto_final/blob/master/docs/images/2registrar.PNG)
+
+## Diagrama actualizar datos de usuario
+![mockup4](https://github.com/Miguelvillalba/proyecto_final/blob/master/docs/images/sintitulo.png)
