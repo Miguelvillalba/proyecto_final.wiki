@@ -9,6 +9,6 @@ Mokups y diagramas
 
 ![mockup4](https://github.com/Miguelvillalba/proyecto_final/blob/master/docs/images/mokup4.jpg)
 
-## mockup de selección de información (BD)
+## Diagrama de selección de información (BD)
 
 ![mockup4](https://github.com/Miguelvillalba/proyecto_final/blob/master/docs/images/Diagrama.png)
