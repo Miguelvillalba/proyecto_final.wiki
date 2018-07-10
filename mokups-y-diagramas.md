@@ -20,4 +20,4 @@ Mokups y diagramas
 ![mockup4](https://github.com/Miguelvillalba/proyecto_final/blob/master/docs/images/2registrar.PNG)
 
 ## Diagrama actualizar datos de usuario
-![mockup4](https://github.com/Miguelvillalba/proyecto_final/blob/master/docs/images/sintitulo.png)
+![mockup4](https://github.com/Miguelvillalba/proyecto_final/blob/master/docs/images/Sin%20título.png)
